@@ -5,20 +5,36 @@
 
 <img width="112" height="112" alt="icono" src="https://github.com/user-attachments/assets/071b6b62-97f6-4ae3-aab5-2c7a619c97ca" />
 
-     Pantalla de Inicio -       Ajustes         -      Podcast         -    Audiolibros   
+     Pantalla de Inicio       
 
 
+<img width="184" height="184" alt="01_inicio" src="https://github.com/user-attachments/assets/623c5aa7-ad55-4330-87e2-09f3d12fe050" />
 
-<img width="184" height="184" alt="01_inicio" src="https://github.com/user-attachments/assets/623c5aa7-ad55-4330-87e2-09f3d12fe050" /> <img width="184" height="184" alt="06_ajustes" src="https://github.com/user-attachments/assets/970141a8-ebbd-473b-a003-fb6f5f5ddc9b" /> 
+    Ajustes             
+
+<img width="184" height="184" alt="06_ajustes" src="https://github.com/user-attachments/assets/970141a8-ebbd-473b-a003-fb6f5f5ddc9b" /> 
+
+    Podcast           
+
 <img width="184" height="184" alt="05_podcasts" src="https://github.com/user-attachments/assets/d2e535a5-84c0-489d-a482-28396991f3b6" /> 
+
+    Audiolibros
+
+
 <img width="184" height="184" alt="04_audiolibros" src="https://github.com/user-attachments/assets/28d7e8cd-d996-4483-9e6f-ed4b84f2ad88" /> 
 
 
 
 
 
-    Radio en Directo    - Musica & Youtube Music 
+    Radio en Directo    
 <img width="184" height="184" alt="03_radio" src="https://github.com/user-attachments/assets/d8443aa9-d424-468b-bfab-1782e92fd008" /> 
+
+
+    Musica & Youtube Music 
+
+
+
 <img width="184" height="184" alt="02_busqueda" src="https://github.com/user-attachments/assets/12b286e6-ed57-468e-b54a-e7c332430865" />
 
 
