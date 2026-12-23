@@ -10,15 +10,15 @@
 
 <img width="184" height="184" alt="01_inicio" src="https://github.com/user-attachments/assets/623c5aa7-ad55-4330-87e2-09f3d12fe050" />
 
-    Ajustes             
+          Ajustes             
 
 <img width="184" height="184" alt="06_ajustes" src="https://github.com/user-attachments/assets/970141a8-ebbd-473b-a003-fb6f5f5ddc9b" /> 
 
-    Podcast           
+          Podcast           
 
 <img width="184" height="184" alt="05_podcasts" src="https://github.com/user-attachments/assets/d2e535a5-84c0-489d-a482-28396991f3b6" /> 
 
-    Audiolibros
+        Audiolibros
 
 
 <img width="184" height="184" alt="04_audiolibros" src="https://github.com/user-attachments/assets/28d7e8cd-d996-4483-9e6f-ed4b84f2ad88" /> 
@@ -27,7 +27,7 @@
 
 
 
-    Radio en Directo    
+      Radio en Directo    
 <img width="184" height="184" alt="03_radio" src="https://github.com/user-attachments/assets/d8443aa9-d424-468b-bfab-1782e92fd008" /> 
 
 
@@ -52,7 +52,7 @@
 
 
 
-*Único reproductor para Wear Os de música y audio de YouTube sin API con motor propio.
+*Único reproductor para Wear Os de música y audio de YouTube sin API y con motor propio.
 
 Reproductor de música para **Wear OS** con búsqueda online, diseñado para la pantalla redonda del reloj, con el estilo visual de Brau Tecno Sport.
 
