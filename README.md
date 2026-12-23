@@ -5,7 +5,7 @@ ICONO:
 
 <img width="112" height="112" alt="icono" src="https://github.com/user-attachments/assets/071b6b62-97f6-4ae3-aab5-2c7a619c97ca" />
 
-     Pantalla de Inicio: 
+     Pantalla de Inicio - Ajustes  -  
 
 
 
