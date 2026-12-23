@@ -6,6 +6,9 @@ ICONO:
 <img width="112" height="112" alt="icono" src="https://github.com/user-attachments/assets/071b6b62-97f6-4ae3-aab5-2c7a619c97ca" />
 
 Pantalla de Inicio: 
+
+
+
 <img width="184" height="184" alt="01_inicio" src="https://github.com/user-attachments/assets/623c5aa7-ad55-4330-87e2-09f3d12fe050" />
 
 
