@@ -1,8 +1,6 @@
 # Br Music
 
-Reproductor de música para **Wear OS** con búsqueda online, inspirado en la idea de
-Harmony-Music pero diseñado para la pantalla redonda del reloj, con el estilo visual de
-Br Sport.
+Reproductor de música para **Wear OS** con búsqueda online, diseñado para la pantalla redonda del reloj Wear OS, con el estilo visual de Brau Tecno Sport.
 
 ## Funciones
 
@@ -11,8 +9,7 @@ Br Sport.
   y audiolibros de LibriVox.
 - **Radio en directo**: ~50 000 emisoras del directorio Radio Browser.
 - **Podcasts**: directorio iTunes + fyyd, con episodios desde el RSS.
-- **YouTube solo audio** con GeckoView (motor propio; en Wear OS no hay WebView fiable):
-  el vídeo se oculta al sonar y queda solo el audio.
+- **YouTube solo audio** con GeckoView (motor propio; en Wear OS )
 - **Descargas** de las fuentes que lo permiten, en la carpeta compartida Music/Br Music,
   con vista de tamaño y espacio libre antes de descargar.
 - **Vibración al ritmo** de lo que suena (HapticGenerator, Android 12+).
@@ -35,7 +32,7 @@ el proyecto genera un APK por arquitectura (ABI splits).
 Aplicación creada por el Youtuber [brau_tecno_sport](https://www.youtube.com/@brau_tecno_sport).
 Puede colaborar con el proyecto acudiendo al canal y haciendo un regalo o donación.
 
-Un enorme agradecimiento a elJedi, por su gran apoyo incondicional y colaboración.
+Un enorme agradecimiento a elJedai (https://github.com/eljedai), por su gran apoyo incondicional y colaboración.
 
 ## Licencia
 
