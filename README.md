@@ -17,7 +17,7 @@
 
 
 
-    Radio en Directo -   Musica y Youtube Music 
+    Radio en Directo    - Musica & Youtube Music 
 <img width="184" height="184" alt="03_radio" src="https://github.com/user-attachments/assets/d8443aa9-d424-468b-bfab-1782e92fd008" /> 
 <img width="184" height="184" alt="02_busqueda" src="https://github.com/user-attachments/assets/12b286e6-ed57-468e-b54a-e7c332430865" />
 
