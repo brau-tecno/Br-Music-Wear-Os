@@ -1,6 +1,8 @@
 # Br Music Wear Os
 
-ICONO;
+ICONO:
+
+
 <img width="512" height="512" alt="icono" src="https://github.com/user-attachments/assets/071b6b62-97f6-4ae3-aab5-2c7a619c97ca" />
 
 
