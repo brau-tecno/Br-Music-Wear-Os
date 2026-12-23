@@ -41,7 +41,7 @@
 Reproductor de música para **Wear OS** con búsqueda online, diseñado para la pantalla redonda del reloj, con el estilo visual de Brau Tecno Sport.
 
 
-## Descargas: [Descargar APK](https://github.com/brau-tecno/Br.-Music-Wear-Os./releases).
+
 
 ## Funciones
 
@@ -72,6 +72,8 @@ el proyecto genera un APK por arquitectura (ABI splits).
 
 Aplicación creada por el Youtuber [brau_tecno_sport](https://www.youtube.com/@brau_tecno_sport).
 Puede colaborar con el proyecto acudiendo al canal y haciendo un regalo o donación.
+
+## Descargas: [Descargar APK](https://github.com/brau-tecno/Br.-Music-Wear-Os./releases).
 
 Un enorme agradecimiento a elJedai (https://github.com/eljedai), por su gran apoyo incondicional y colaboración.
 
