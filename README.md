@@ -71,8 +71,7 @@ el proyecto genera un APK por arquitectura (ABI splits).
 ## Créditos
 
 Aplicación creada por el Youtuber [brau_tecno_sport](https://www.youtube.com/@brau_tecno_sport).
-Puede COLABORAR con el proyecto acudiendo al canal y haciendo un ## REGALO O DONACION.
-
+Puede COLABORAR con el proyecto acudiendo al canal y haciendo un REGALO O DONACION.
 ## Descargas: [Descargar APK](https://github.com/brau-tecno/Br.-Music-Wear-Os./releases).
 
 Un enorme agradecimiento a elJedai (https://github.com/eljedai), por su gran apoyo incondicional y colaboración.
