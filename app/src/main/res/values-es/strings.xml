@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Br Music</string>
+
+    <string name="common_cancel">Cancelar</string>
+    <string name="common_delete">Borrar</string>
+    <string name="common_close">Cerrar</string>
+    <string name="common_exit">Salir</string>
+    <string name="common_back">Atrás</string>
+
+    <string name="menu_search">Buscar</string>
+    <string name="menu_favorites">Favoritos</string>
+    <string name="menu_folders">Carpetas</string>
+    <string name="menu_downloads">Descargas</string>
+    <string name="menu_settings">Ajustes</string>
+    <string name="menu_songs">Canciones</string>
+    <string name="menu_new_folder">Nueva carpeta</string>
+    <string name="common_new_folder">Carpeta</string>
+
+    <string name="library_empty">No se encontró música en el reloj.</string>
+    <string name="library_permission">Se necesita acceso a tu música para mostrar la biblioteca.</string>
+    <string name="library_grant">Permitir acceso</string>
+
+    <string name="search_title">Buscar</string>
+    <string name="search_hint">Buscar música</string>
+    <string name="search_empty">Nada coincide con tu búsqueda.</string>
+
+    <string name="player_title">Sonando</string>
+    <string name="player_nothing">No hay nada sonando</string>
+    <string name="player_play">Reproducir</string>
+    <string name="player_pause">Pausar</string>
+    <string name="player_next">Siguiente</string>
+    <string name="player_previous">Anterior</string>
+    <string name="player_fav_add">Añadir a favoritos</string>
+    <string name="player_fav_remove">Quitar de favoritos</string>
+    <string name="player_folder_add">Añadir a carpeta</string>
+    <string name="player_download">Descargar</string>
+    <string name="player_download_delete">Borrar descarga</string>
+    <string name="player_downloaded">Descargada</string>
+
+    <string name="favorites_title">Favoritos</string>
+    <string name="favorites_empty">Aún no hay favoritos.</string>
+
+    <string name="folders_title">Carpetas</string>
+    <string name="folders_empty">Aún no hay carpetas.</string>
+    <string name="folder_new_title">Nueva carpeta</string>
+    <string name="folder_name_hint">Nombre de la carpeta</string>
+    <string name="folder_create">Crear</string>
+    <string name="folder_empty">Esta carpeta está vacía.</string>
+    <string name="folder_delete">Borrar carpeta</string>
+    <string name="folder_remove_track">Quitar de la carpeta</string>
+    <string name="folder_delete_confirm">¿Borrar la carpeta «%1$s»?</string>
+    <string name="folder_picker_title">Añadir a carpeta</string>
+    <string name="folder_picker_empty">Crea primero una carpeta.</string>
+
+    <string name="downloads_title">Descargas</string>
+    <string name="downloads_empty">Aún no hay descargas.</string>
+    <string name="downloads_total">Espacio usado: %1$s</string>
+    <string name="downloads_delete_all">Borrar todas las descargas</string>
+    <string name="downloads_confirm_one">¿Borrar esta descarga?</string>
+    <string name="downloads_confirm_all">¿Borrar todas las descargas?</string>
+    <string name="downloads_deleted">Descarga borrada.</string>
+
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_system">Sistema</string>
+    <string name="settings_font">Tamaño de letra</string>
+    <string name="font_small">Pequeña</string>
+    <string name="font_normal">Normal</string>
+    <string name="font_large">Grande</string>
+    <string name="font_huge">Enorme</string>
+    <string name="settings_language">Idioma</string>
+    <string name="language_system">Sistema</string>
+    <string name="settings_border_color">Color de los bordes</string>
+    <string name="settings_button_color">Color de los botones</string>
+    <string name="color_orange">Naranja</string>
+    <string name="color_cyan">Cian</string>
+    <string name="color_white">Blanco</string>
+    <string name="color_green">Verde</string>
+    <string name="color_pink">Rosa</string>
+    <string name="settings_warnings">Advertencias legales</string>
+    <string name="settings_credits">Créditos</string>
+    <string name="settings_error_log">Registro de errores</string>
+
+    <string name="warnings_title">Advertencias legales</string>
+    <string name="warnings_body">Br Music es un reproductor de música. Reproduce la música de tu reloj y busca en catálogos online gratuitos: Audius, Internet Archive, Openverse y ccMixter. Todas las canciones se pueden escuchar online; solo se descargan las de Internet Archive cuando su artista o su licencia lo permiten, y las de Openverse son solo online. Los audiolibros proceden de la colección de dominio público LibriVox.\n\nRespeta los derechos de autor: no reproduzcas, copies ni compartas música sin permiso de sus autores o titulares de derechos. Las copias descargadas son solo para tu escucha personal sin conexión.\n\nTú eres responsable de los archivos guardados en tu reloj y del uso que hagas de ellos. La app no incluye ni distribuye música.\n\nLa app no recoge ni envía datos.</string>
+
+    <string name="credits_title">Créditos</string>
+    <string name="credits_author">Aplicación creada por el Youtuber: %1$s</string>
+    <string name="credits_collaborate">puede colaborar con este proyecto acudiendo al canal y haciendo un regalo o donación.</string>
+    <string name="credits_thanks">Un enorme agradecimiento a elJedi, por su gran apoyo incondicional y colaboración.</string>
+    <string name="credits_open_channel">Abrir canal</string>
+
+    <string name="error_title">Se produjo un error</string>
+    <string name="error_copy">Copiar error</string>
+    <string name="error_close">Cerrar</string>
+    <string name="error_copied">Error copiado</string>
+    <string name="error_log_title">Registro de errores</string>
+    <string name="error_log_empty">No hay errores registrados.</string>
+    <string name="error_log_copy">Copiar errores</string>
+    <string name="error_log_share">Compartir</string>
+    <string name="error_log_delete">Borrar registro</string>
+    <string name="error_log_delete_confirm">¿Borrar el registro de errores?</string>
+    <string name="error_log_deleted">Registro de errores borrado.</string>
+
+    <string name="exit_title">¿Salir de Br Music?</string>
+    <string name="exit_confirm">Salir</string>
+
+    <string name="msg_downloaded">Descargada</string>
+    <string name="msg_download_failed">No se pudo descargar esta canción.</string>
+
+    <string name="cd_play">Reproducir</string>
+    <string name="cd_pause">Pausar</string>
+    <string name="cd_next">Siguiente</string>
+    <string name="cd_previous">Anterior</string>
+    <string name="cd_favorite">Favorito</string>
+    <string name="cd_unfavorite">Quitar favorito</string>
+    <string name="cd_delete">Borrar</string>
+    <string name="cd_folder">Carpeta</string>
+    <string name="cd_download">Descargar</string>
+    <string name="cd_search">Buscar</string>
+    <string name="cd_settings">Ajustes</string>
+    <string name="cd_music">Música</string>
+    <string name="cd_back">Atrás</string>
+    <string name="cd_share">Compartir</string>
+    <string name="cd_add">Añadir</string>
+    <string name="cd_close">Cerrar</string>
+    <string name="search_local">En el reloj</string>
+    <string name="search_audius">Audius</string>
+    <string name="search_archive">Internet Archive</string>
+    <string name="search_audiobooks">Audiolibros</string>
+    <string name="search_online_failed">No se pudo buscar online. Comprueba la conexión.</string>
+    <string name="source_audius">Audius</string>
+    <string name="source_archive">Internet Archive</string>
+    <string name="download_confirm_title">¿Descargar «%1$s»?</string>
+    <string name="download_confirm_details">Ocupa: %1$s · Espacio libre: %2$s</string>
+    <string name="msg_stream_only">Solo disponible online (sin descarga).</string>
+    <string name="player_save_position">Guardar para después</string>
+    <string name="player_position_saved">Guardado en %1$s</string>
+    <string name="player_save_folder_suggest">¿Lo guardas en una carpeta para encontrarlo después?</string>
+    <string name="download_failed">No se pudo descargar</string>
+    <string name="search_openverse">Openverse (online)</string>
+    <string name="source_openverse">Openverse</string>
+    <string name="search_ccmixter">ccMixter</string>
+    <string name="source_ccmixter">ccMixter</string>
+    <string name="source_librivox">LibriVox</string>
+    <string name="menu_books">Audiolibros</string>
+    <string name="menu_storage">Almacenamiento</string>
+    <string name="storage_title">Audio almacenado</string>
+    <plurals name="storage_count">
+        <item quantity="one">%1$d pista</item>
+        <item quantity="other">%1$d pistas</item>
+    </plurals>
+    <string name="cd_volume_up">Subir volumen</string>
+    <string name="cd_volume_down">Bajar volumen</string>
+    <string name="play_failed">No se pudo reproducir: %1$s. Comprueba la conexión.</string>
+    <string name="play_removed">No se puede reproducir: %1$s. La censura la ha retirado del servidor.</string>
+    <string name="play_removed_short">La censura la ha retirado del servidor.</string>
+    <string name="play_failed_short">Error de reproducción</string>
+    <string name="download_in_progress">Descargando…</string>
+    <string name="menu_radio">Radio</string>
+    <string name="menu_podcasts">Podcasts</string>
+    <string name="radio_title">Radio en directo</string>
+    <string name="radio_hint">Buscar emisoras</string>
+    <string name="podcasts_title">Podcasts</string>
+    <string name="podcasts_hint">Buscar podcasts</string>
+    <string name="podcasts_empty">No hay episodios.</string>
+    <string name="search_top">Los 10 más buscados</string>
+    <string name="source_radio">Radio</string>
+    <string name="source_podcast">Podcast</string>
+    <string name="search_books_hint">Buscar audiolibros</string>
+    <string name="home_move_left">Mover a la izquierda</string>
+    <string name="home_move_right">Mover a la derecha</string>
+    <string name="settings_home_icons">Iconos de Inicio</string>
+    <string name="menu_youtube">YouTube</string>
+    <string name="youtube_title">YouTube</string>
+    <string name="youtube_hint">Buscar vídeos</string>
+    <string name="youtube_web_note">El audio suena desde la web de YouTube; si no suena, prueba otro vídeo.</string>
+    <string name="youtube_audio_only">Reproduciendo solo audio</string>
+</resources>

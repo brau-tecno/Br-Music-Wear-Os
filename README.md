@@ -1,0 +1,47 @@
+# Br Music
+
+Reproductor de música para **Wear OS** con búsqueda online, inspirado en la idea de
+Harmony-Music pero diseñado para la pantalla redonda del reloj, con el estilo visual de
+Br Sport.
+
+## Funciones
+
+- **Música del reloj**: biblioteca local, búsqueda, favoritos y carpetas.
+- **Fuentes online gratuitas y legales**: Audius, Internet Archive, Openverse, ccMixter
+  y audiolibros de LibriVox.
+- **Radio en directo**: ~50 000 emisoras del directorio Radio Browser.
+- **Podcasts**: directorio iTunes + fyyd, con episodios desde el RSS.
+- **YouTube solo audio** con GeckoView (motor propio; en Wear OS no hay WebView fiable):
+  el vídeo se oculta al sonar y queda solo el audio.
+- **Descargas** de las fuentes que lo permiten, en la carpeta compartida Music/Br Music,
+  con vista de tamaño y espacio libre antes de descargar.
+- **Vibración al ritmo** de lo que suena (HapticGenerator, Android 12+).
+- **Ajustes**: tema (oscuro por defecto), tamaño de letra, idioma (es-ES, en, de),
+  colores, iconos de Inicio configurables, advertencias legales, registro de errores y créditos.
+
+## Compilar
+
+Requisitos: JDK 17 y Android SDK (compileSdk 37).
+
+```
+./gradlew :app:assembleDebug
+```
+
+El APK sale en `app/build/outputs/apk/debug/`. Incluye GeckoView, así que pesa bastante:
+el proyecto genera un APK por arquitectura (ABI splits).
+
+## Créditos
+
+Aplicación creada por el Youtuber [brau_tecno_sport](https://www.youtube.com/@brau_tecno_sport).
+Puede colaborar con el proyecto acudiendo al canal y haciendo un regalo o donación.
+
+Un enorme agradecimiento a elJedi, por su gran apoyo incondicional y colaboración.
+
+## Licencia
+
+GNU General Public License v3.0 (ver [LICENSE](LICENSE)).
+
+## Aviso legal
+
+Br Music no incluye ni distribuye música. Las descargas solo se ofrecen en las fuentes
+cuya licencia o artista lo permiten. Respeta los derechos de autor.

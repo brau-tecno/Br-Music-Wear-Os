@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="br_bg_top">#0B1F2A</color>
+    <color name="br_bg_bottom">#123E4A</color>
+    <color name="br_accent">#FF6D00</color>
+    <color name="br_text_secondary">#B0BEC5</color>
+    <color name="ic_launcher_background">#0B1F2A</color>
+</resources>

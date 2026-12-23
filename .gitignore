@@ -1,0 +1,31 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+.kotlin/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+*.hprof
+
+# APKs y artefactos
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Claves y secretos (nunca subir)
+*.jks
+*.keystore
+keystore.properties
+signing.properties

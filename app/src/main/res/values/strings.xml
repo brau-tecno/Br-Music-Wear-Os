@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Br Music</string>
+
+    <string name="common_cancel">Cancel</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_close">Close</string>
+    <string name="common_exit">Exit</string>
+    <string name="common_back">Back</string>
+
+    <string name="menu_search">Search</string>
+    <string name="menu_favorites">Favorites</string>
+    <string name="menu_folders">Folders</string>
+    <string name="menu_downloads">Downloads</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_songs">Songs</string>
+    <string name="menu_new_folder">New folder</string>
+    <string name="common_new_folder">New folder</string>
+
+    <string name="library_empty">No music found on the watch.</string>
+    <string name="library_permission">Access to your music is needed to show the library.</string>
+    <string name="library_grant">Allow access</string>
+
+    <string name="search_title">Search</string>
+    <string name="search_hint">Search music</string>
+    <string name="search_empty">Nothing matches your search.</string>
+
+    <string name="player_title">Now playing</string>
+    <string name="player_nothing">Nothing playing</string>
+    <string name="player_play">Play</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_next">Next</string>
+    <string name="player_previous">Previous</string>
+    <string name="player_fav_add">Add to favorites</string>
+    <string name="player_fav_remove">Remove from favorites</string>
+    <string name="player_folder_add">Add to folder</string>
+    <string name="player_download">Download</string>
+    <string name="player_download_delete">Delete download</string>
+    <string name="player_downloaded">Downloaded</string>
+
+    <string name="favorites_title">Favorites</string>
+    <string name="favorites_empty">No favorites yet.</string>
+
+    <string name="folders_title">Folders</string>
+    <string name="folders_empty">No folders yet.</string>
+    <string name="folder_new_title">New folder</string>
+    <string name="folder_name_hint">Folder name</string>
+    <string name="folder_create">Create</string>
+    <string name="folder_empty">This folder is empty.</string>
+    <string name="folder_delete">Delete folder</string>
+    <string name="folder_remove_track">Remove from folder</string>
+    <string name="folder_delete_confirm">Delete folder \"%1$s\"?</string>
+    <string name="folder_picker_title">Add to folder</string>
+    <string name="folder_picker_empty">Create a folder first.</string>
+
+    <string name="downloads_title">Downloads</string>
+    <string name="downloads_empty">No downloads yet.</string>
+    <string name="downloads_total">Used space: %1$s</string>
+    <string name="downloads_delete_all">Delete all downloads</string>
+    <string name="downloads_confirm_one">Delete this download?</string>
+    <string name="downloads_confirm_all">Delete all downloads?</string>
+    <string name="downloads_deleted">Download deleted.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_system">System</string>
+    <string name="settings_font">Text size</string>
+    <string name="font_small">Small</string>
+    <string name="font_normal">Normal</string>
+    <string name="font_large">Large</string>
+    <string name="font_huge">Huge</string>
+    <string name="settings_language">Language</string>
+    <string name="language_system">System</string>
+    <string name="settings_border_color">Border color</string>
+    <string name="settings_button_color">Button color</string>    <string name="color_orange">Orange</string>
+    <string name="color_cyan">Cyan</string>
+    <string name="color_white">White</string>
+    <string name="color_green">Green</string>
+    <string name="color_pink">Pink</string>
+    <string name="settings_warnings">Legal warnings</string>
+    <string name="settings_credits">Credits</string>
+    <string name="settings_error_log">Error log</string>
+
+    <string name="warnings_title">Legal warnings</string>
+    <string name="warnings_body">Br Music is a music player. It plays the music on your watch and searches free online catalogs: Audius, Internet Archive, Openverse and ccMixter. Every track can be streamed online; downloads are only offered for Internet Archive tracks when their artist or license allows it, and Openverse tracks are online only. Audiobooks come from the public domain LibriVox collection.\n\nRespect copyright: do not reproduce, copy or share music without permission from its authors or rights holders. Downloaded copies are only meant for your own offline listening.\n\nYou are responsible for the files stored on your watch and for how you use them. The app does not include or distribute any music.\n\nThe app does not collect or send any data.</string>
+
+    <string name="credits_title">Credits</string>
+    <string name="credits_author">App created by the YouTuber: %1$s</string>
+    <string name="credits_collaborate">You can support this project by visiting the channel and making a gift or donation.</string>
+    <string name="credits_thanks">A huge thank you to elJedi, for his great unconditional support and collaboration.</string>
+    <string name="credits_open_channel">Open channel</string>
+
+    <string name="error_title">An error occurred</string>
+    <string name="error_copy">Copy error</string>
+    <string name="error_close">Close</string>
+    <string name="error_copied">Error copied</string>
+    <string name="error_log_title">Error log</string>
+    <string name="error_log_empty">No errors recorded.</string>
+    <string name="error_log_copy">Copy errors</string>
+    <string name="error_log_share">Share</string>
+    <string name="error_log_delete">Delete log</string>
+    <string name="error_log_delete_confirm">Delete the error log?</string>
+    <string name="error_log_deleted">Error log deleted.</string>
+
+    <string name="exit_title">Exit Br Music?</string>
+    <string name="exit_confirm">Exit</string>
+
+    <string name="msg_downloaded">Downloaded</string>
+    <string name="msg_download_failed">Could not download this song.</string>
+
+    <string name="cd_play">Play</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_next">Next</string>
+    <string name="cd_previous">Previous</string>
+    <string name="cd_favorite">Favorite</string>
+    <string name="cd_unfavorite">Remove favorite</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_folder">Folder</string>
+    <string name="cd_download">Download</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_music">Music</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_share">Share</string>
+    <string name="cd_add">Add</string>
+    <string name="cd_close">Close</string>
+    <string name="search_local">On the watch</string>
+    <string name="search_audius">Audius</string>
+    <string name="search_archive">Internet Archive</string>
+    <string name="search_audiobooks">Audiobooks</string>
+    <string name="search_online_failed">Could not search online. Check the connection.</string>
+    <string name="source_audius">Audius</string>
+    <string name="source_archive">Internet Archive</string>
+    <string name="download_confirm_title">Download \"%1$s\"?</string>
+    <string name="download_confirm_details">Size: %1$s · Free space: %2$s</string>
+    <string name="msg_stream_only">Only available online (no download).</string>
+    <string name="player_save_position">Save for later</string>
+    <string name="player_position_saved">Saved at %1$s</string>
+    <string name="player_save_folder_suggest">Save it in a folder to find it later?</string>
+    <string name="download_failed">Download failed</string>
+    <string name="search_openverse">Openverse (online)</string>
+    <string name="source_openverse">Openverse</string>
+    <string name="search_ccmixter">ccMixter</string>
+    <string name="source_ccmixter">ccMixter</string>
+    <string name="source_librivox">LibriVox</string>
+    <string name="menu_books">Audiobooks</string>
+    <string name="menu_storage">Storage</string>
+    <string name="storage_title">Stored audio</string>
+    <plurals name="storage_count">
+        <item quantity="one">%1$d track</item>
+        <item quantity="other">%1$d tracks</item>
+    </plurals>
+    <string name="cd_volume_up">Subir volumen</string>
+    <string name="cd_volume_down">Bajar volumen</string>
+    <string name="play_failed">Could not play: %1$s. Check the connection.</string>
+    <string name="play_removed">Cannot play: %1$s. It has been removed from the server (censorship).</string>
+    <string name="play_removed_short">It has been removed from the server (censorship).</string>
+    <string name="play_failed_short">Playback failed</string>
+    <string name="download_in_progress">Downloading…</string>
+    <string name="menu_radio">Radio</string>
+    <string name="menu_podcasts">Podcasts</string>
+    <string name="radio_title">Live radio</string>
+    <string name="radio_hint">Search stations</string>
+    <string name="podcasts_title">Podcasts</string>
+    <string name="podcasts_hint">Search podcasts</string>
+    <string name="podcasts_empty">No episodes.</string>
+    <string name="search_top">Top 10</string>
+    <string name="source_radio">Radio</string>
+    <string name="source_podcast">Podcast</string>
+    <string name="search_books_hint">Search audiobooks</string>
+    <string name="home_move_left">Move left</string>
+    <string name="home_move_right">Move right</string>
+    <string name="settings_home_icons">Home icons</string>
+    <string name="menu_youtube">YouTube</string>
+    <string name="youtube_title">YouTube</string>
+    <string name="youtube_hint">Search videos</string>
+    <string name="youtube_web_note">Audio plays from the YouTube website; if it doesn\'t play, try another video.</string>
+    <string name="youtube_audio_only">Playing audio only</string>
+</resources>
