@@ -40,6 +40,9 @@
 
 Reproductor de música para **Wear OS** con búsqueda online, diseñado para la pantalla redonda del reloj, con el estilo visual de Brau Tecno Sport.
 
+
+## Descargas: [Descargar APK](https://github.com/brau-tecno/Br.-Music-Wear-Os./releases).
+
 ## Funciones
 
 - **Música del reloj**: biblioteca local, búsqueda, favoritos y carpetas.
