@@ -66,7 +66,7 @@ Reproductor de música para **Wear OS** con búsqueda online, diseñado para la 
   y audiolibros de LibriVox.
 - **Radio en directo**: ~50 000 emisoras del directorio Radio Browser.
 - **Podcasts**: directorio iTunes + fyyd, con episodios desde el RSS.
-- **YouTube solo audio** con GeckoView (motor propio; en Wear OS )
+- **YouTube solo audio** con motor propio en Wear OS.
 - **Descargas** de las fuentes que lo permiten, en la carpeta compartida Music/Br Music,
   con vista de tamaño y espacio libre antes de descargar.
 - **Vibración al ritmo** de lo que suena (HapticGenerator, Android 12+).
