@@ -1,6 +1,6 @@
 # Br Music
 
-Reproductor de música para **Wear OS** con búsqueda online, diseñado para la pantalla redonda del reloj Wear OS, con el estilo visual de Brau Tecno Sport.
+Reproductor de música para **Wear OS** con búsqueda online, diseñado para la pantalla redonda del reloj, con el estilo visual de Brau Tecno Sport.
 
 ## Funciones
 
