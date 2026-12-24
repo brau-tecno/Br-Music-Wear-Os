@@ -86,7 +86,7 @@ el proyecto genera un APK por arquitectura (ABI splits).
 
 ## Créditos
 
-(Ocupa un poco por youtube, tardará algo en instalar - Disfrutarla)
+(La aplicación ocupa un poco por youtube, tardará algo en instalar - Disfrutarla)
 
 ## Descargas: [Descargar APK](https://github.com/brau-tecno/Br.-Music-Wear-Os./releases).
 
